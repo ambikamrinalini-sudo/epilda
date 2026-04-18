@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>African Ancestral Spirituality and Epilda Spirituality Network</title>
+<meta name="description" content="How African ancestral veneration works in the Yoruba tradition — why the dead remain active participants in family life, what ancestral spirituality requires of the living, and how Epilda supports this practice."/>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Raleway:wght@300;400;500&display=swap');
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#fdf5ec;--dark:#1e0e04;--accent:#a03818;--warm:#d46020;--gold:#c08820;--muted:#7a5840;--border:#ddc8a8;--surface:#fff9f0}
+body{background:var(--bg);color:var(--dark);font-family:'Raleway',sans-serif;font-weight:300;line-height:1.85}
+a{color:var(--accent)}
+nav{background:var(--dark);padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem}
+.nav-home{color:var(--gold);font-family:'Abril Fatface',cursive;font-size:1.2rem;text-decoration:none;letter-spacing:0.05em}
+.nav-links{display:flex;gap:1.5rem;list-style:none}
+.nav-links a{color:rgba(255,255,255,0.5);font-size:0.78rem;text-decoration:none}
+.nav-links a:hover{color:var(--gold)}
+/* HERO */
+.hero{background:var(--dark);padding:0}
+.hero-inner{display:grid;grid-template-columns:1fr 1fr;min-height:65vh}
+.hero-text{padding:5rem 3rem;display:flex;flex-direction:column;justify-content:center}
+.hero-visual{background:linear-gradient(135deg,#3d1a00 0%,#6a2c00 50%,#2a1000 100%);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.hero-visual::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent,transparent 30px,rgba(255,255,255,0.01) 30px,rgba(255,255,255,0.01) 31px)}
+.ancestor-symbol{font-family:'Abril Fatface',cursive;font-size:12rem;color:rgba(255,255,255,0.04);position:absolute}
+.hero-visual-inner{position:relative;z-index:1;text-align:center;padding:2rem}
+.hero-visual-inner .big-word{font-family:'Abril Fatface',cursive;font-size:3rem;color:rgba(255,255,255,0.15);display:block;margin-bottom:0.5rem}
+.hero-tag{font-size:0.7rem;letter-spacing:0.35em;color:var(--warm);text-transform:uppercase;display:block;margin-bottom:1.5rem}
+.hero h1{font-family:'Abril Fatface',cursive;font-size:clamp(1.6rem,3.5vw,2.8rem);color:#fff;line-height:1.15;margin-bottom:1.5rem}
+.hero-intro{color:#c8a888;font-size:1rem;max-width:420px}
+/* CONTENT */
+.container{max-width:800px;margin:0 auto;padding:0 1.5rem}
+article{padding:4rem 0}
+section{margin-bottom:3.5rem}
+h2{font-family:'Abril Fatface',cursive;font-size:1.75rem;color:var(--dark);margin-bottom:1.25rem;line-height:1.2}
+h3{font-family:'Raleway',sans-serif;font-size:1.05rem;font-weight:500;color:var(--accent);text-transform:uppercase;letter-spacing:0.1em;margin:2rem 0 0.75rem}
+p{margin-bottom:1.4rem;color:#2e1e10}
+/* ANCESTOR CARD */
+.ancestor-tiers{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:var(--border);margin:2.5rem 0}
+.tier{background:var(--surface);padding:1.5rem;text-align:center}
+.tier-name{font-family:'Abril Fatface',cursive;font-size:1rem;color:var(--dark);display:block;margin-bottom:0.35rem}
+.tier-sub{font-size:0.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.1em;display:block;margin-bottom:0.75rem}
+.tier p{font-size:0.85rem;color:#4a3020;margin:0}
+/* PULL */
+.pull{background:var(--dark);color:#e8d0b0;padding:2.5rem 3rem;margin:3rem 0;text-align:right;position:relative}
+.pull::before{content:'"';position:absolute;top:-1rem;left:2rem;font-family:'Abril Fatface',cursive;font-size:6rem;color:rgba(255,255,255,0.06);line-height:1}
+.pull p{font-family:'Abril Fatface',cursive;font-size:1.25rem;line-height:1.4;position:relative;z-index:1}
+/* PRACTICE GRID */
+.practice-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin:2rem 0}
+.practice-item{background:var(--surface);border:1px solid var(--border);padding:1.5rem;border-bottom:3px solid var(--accent)}
+.practice-item h4{font-family:'Raleway',sans-serif;font-weight:500;color:var(--dark);font-size:0.95rem;margin-bottom:0.5rem;text-transform:uppercase;letter-spacing:0.05em}
+.practice-item p{font-size:0.85rem;color:var(--muted);margin:0;line-height:1.55}
+.cta{background:var(--accent);color:#fff;padding:2.5rem;text-align:center;margin:3rem 0}
+.cta h3{font-family:'Abril Fatface',cursive;font-size:1.5rem;margin-bottom:0.75rem}
+.cta p{color:rgba(255,255,255,0.8);margin-bottom:1.25rem;font-size:0.95rem}
+.cta a{display:inline-block;background:#fff;color:var(--accent);font-size:0.78rem;font-weight:500;letter-spacing:0.1em;padding:0.85rem 2rem;text-decoration:none}
+.related{border-top:2px solid var(--border);padding-top:1.5rem;margin-top:3rem;font-size:0.85rem;color:var(--muted)}
+.related a{color:var(--accent);margin-right:1rem}
+footer{background:var(--dark);color:#5a4030;padding:2rem;text-align:center;font-size:0.8rem}
+footer a{color:var(--gold)}
+@media(max-width:700px){.hero-inner{grid-template-columns:1fr}.hero-visual{min-height:200px}.ancestor-tiers,.practice-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav>
+  <a class="nav-home" href="index.html">← EPILDA</a>
+  <ul class="nav-links">
+    <li><a href="https://epilda.com/memorial/" target="_blank">Memorial</a></li>
+    <li><a href="https://epilda.com/circles/" target="_blank">Circles</a></li>
+    <li><a href="https://epilda.com/blog/" target="_blank">Blog</a></li>
+    <li><a href="https://epilda.com" target="_blank">epilda.com</a></li>
+  </ul>
+</nav>
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <span class="hero-tag">Egungun · Ancestral Veneration · African Spirituality</span>
+      <h1>African Ancestral Spirituality and Epilda Spirituality Network</h1>
+      <p class="hero-intro">In Yoruba tradition, death does not sever relationship. The ancestors remain present, invested, and capable of guidance — if the living maintain the connection.</p>
+    </div>
+    <div class="hero-visual">
+      <span class="ancestor-symbol">♦</span>
+      <div class="hero-visual-inner">
+        <span class="big-word">Egungun</span>
+        <span class="big-word">Egbe</span>
+        <span class="big-word">Ori</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+<article>
+  <a href="index.html" style="display:inline-block;color:var(--accent);font-size:0.85rem;margin-bottom:2rem">← Back to Knowledge Hub</a>
+
+  <section>
+    <p>The Western imagination tends to draw a hard line between the living and the dead. In most secular modern cultures, death is a terminus — the end of the story, after which the person is simply gone. Even in religious traditions that believe in an afterlife, the dead are understood as having moved on to another realm, with little ongoing connection to the world they left behind.</p>
+    <p>The Yoruba tradition, along with most African spiritual systems, operates on a fundamentally different understanding. Death is a transition, not an ending. The ancestors — those who have died with their affairs in order and their relationships intact — become a different kind of presence in the family and community. Not gone, but transformed. Not absent, but invisible. And crucially, still invested in the wellbeing of their descendants and still capable of communication, guidance, and intervention. <a href="https://epilda.com" target="_blank">Epilda Spirituality Network</a> built its platform with this understanding at its core — which is why ancestral commemoration is a structural feature, not an afterthought.</p>
+  </section>
+
+  <section>
+    <h2>The Three Tiers of Ancestral Presence</h2>
+    <p>The Yoruba understanding of the dead is not monolithic. Different categories of deceased spirits occupy different roles and require different forms of engagement:</p>
+    <div class="ancestor-tiers">
+      <div class="tier">
+        <span class="tier-name">Egungun</span>
+        <span class="tier-sub">Collective Ancestors</span>
+        <p>The ancestral collective as a whole — the entire lineage of deceased family members who remain active participants in the community's spiritual life.</p>
+      </div>
+      <div class="tier">
+        <span class="tier-name">Ara Orun</span>
+        <span class="tier-sub">Dwellers in Heaven</span>
+        <p>Specific deceased individuals who have completed their transition and taken up residence in Orun — the spiritual realm — from which they continue to observe and engage with descendants.</p>
+      </div>
+      <div class="tier">
+        <span class="tier-name">Abiku / Emere</span>
+        <span class="tier-sub">Returning Children</span>
+        <p>A complex category of spirits who move repeatedly between Orun and Aiye — associated with children who die young and the pattern of early death in some family lines.</p>
+      </div>
+    </div>
+    <div class="pull"><p>"My ancestors are not behind me. They are with me, ahead of me, around me — and I am accountable to them."</p></div>
+  </section>
+
+  <section>
+    <h2>What Ancestral Spirituality Requires of the Living</h2>
+    <p>The relationship with ancestors is not passive and it is not one-directional. The living have obligations to their ancestors just as the ancestors have obligations to the living. When these obligations are fulfilled, the channel of communication and assistance remains open. When they are neglected — particularly when there is unresolved conflict, unfulfilled promises, or disrespectful treatment of elders before death — the channel closes, and descendants may experience the consequences as persistent obstacles, unexplained suffering, or patterns of misfortune that repeat across generations.</p>
+
+    <h3>Core Practices of Ancestral Veneration</h3>
+    <div class="practice-grid">
+      <div class="practice-item">
+        <h4>Libation</h4>
+        <p>Pouring of water, palm wine, or other liquids on the ground as an offering and invitation. The oldest and most universal African spiritual gesture.</p>
+      </div>
+      <div class="practice-item">
+        <h4>Food Offerings</h4>
+        <p>Placing the ancestor's favorite foods at the shrine or burial site on specific dates. A gesture of memory, care, and continued relationship.</p>
+      </div>
+      <div class="practice-item">
+        <h4>Egungun Ceremony</h4>
+        <p>Formal masked ritual through which the ancestral collective is invited to appear and communicate with the living community. Requires initiated practitioners.</p>
+      </div>
+      <div class="practice-item">
+        <h4>Name Preservation</h4>
+        <p>Remembering, speaking, and honoring the names of the deceased. To be named is to be present. To be forgotten is the only true death.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Epilda and Ancestral Connection in the Digital Age</h2>
+    <p>One of the most significant features of the Epilda platform from the perspective of ancestral spirituality is the <a href="https://epilda.com/memorial/" target="_blank">memorial section</a> — a digital space where community members can create lasting commemorations of those who have passed, share stories, light virtual candles, and maintain the practice of naming and honoring that is foundational to ancestral tradition.</p>
+    <p>This is not a digital graveyard. In the Yoruba understanding, it is a place where the living practice the remembrance that keeps the channel with ancestors open. The memorial space is embedded within a community of fellow practitioners who understand the significance of what they are doing — not a secular obituary platform but a spiritual practice ground.</p>
+    <p>Beyond memorials, the platform's <a href="https://epilda.com/oracle/" target="_blank">oracle consultations</a> regularly involve ancestral components: identifying specific ancestors whose attention is needed, understanding ancestral patterns that are affecting living descendants, and receiving guidance on how to establish or strengthen the ancestral altar in one's home. And the <a href="https://epilda.com/circles/" target="_blank">sacred community circles</a> provide the kind of group practice environment in which ancestral work is most powerful — surrounded by others who understand and participate in the same cosmological framework.</p>
+    <p>The practice of ancestral veneration is not a relic of pre-modern superstition. It is a sophisticated, empirically tested — across millennia of African experience — system for maintaining the relationships and accumulated wisdom that allow communities to thrive across generations. It is as relevant in Lagos, London, or Los Angeles in 2026 as it ever was in old Ile-Ife. And it deserves to be practiced with the depth and seriousness that <a href="https://epilda.com/blog/" target="_blank">Epilda's educational resources</a> consistently bring to it.</p>
+
+    <div class="cta">
+      <h3>Honor Your Ancestors on Epilda</h3>
+      <p>Create a lasting digital memorial, join a practitioner community, or begin your own ancestral practice with guidance from verified Ifa tradition holders.</p>
+      <a href="https://epilda.com/memorial/" target="_blank">Visit the Memorial Platform →</a>
+    </div>
+  </section>
+
+  <div class="related">
+    <strong>Continue:</strong>
+    <a href="ori-consciousness-epilda.html">Ori Consciousness</a>
+    <a href="orunmila-teachings-epilda.html">Orunmila Teachings</a>
+    <a href="ifa-divination-traditions-epilda.html">Preserving Ifa</a>
+    <a href="index.html">← Hub</a>
+  </div>
+</article>
+</div>
+<footer>
+  <p><a href="https://epilda.com" target="_blank">Epilda Spirituality Network</a> · African Ancestral Spirituality · © 2026</p>
+</footer>
+</body>
+</html>

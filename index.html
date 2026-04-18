@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Epilda Spirituality Network | BODE Oracle · Ifa Divination Technology Platform</title>
+<meta name="description" content="Epilda is the world's first AI-powered Ifa Divination technology platform. Explore BODE Oracle, 256 Odu Ifa corpus, Yoruba Orisa wisdom, African ancestral spirituality, and sacred communities across 180+ nations."/>
+<meta name="keywords" content="Epilda, BODE Oracle, Ifa Divination App, Yoruba Spirituality, Orisa, Odu Ifa, African Spirituality Technology, Orunmila, Ori Consciousness"/>
+<meta property="og:title" content="Epilda Spirituality Network | BODE Oracle Ifa Divination"/>
+<meta property="og:description" content="The world's first Ifa Divination technology platform. Ancient wisdom. Digital precision."/>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=Crimson+Pro:ital,wght@0,300;0,400;1,300&display=swap');
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#04080f;
+  --surface:#0a1020;
+  --card:#0f1a2e;
+  --gold:#d4a843;
+  --gold2:#f0c060;
+  --amber:#b5531a;
+  --text:#e8dcc8;
+  --muted:#8a7a68;
+  --border:rgba(212,168,67,0.2);
+  --glow:rgba(212,168,67,0.08);
+}
+html{font-size:17px;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Crimson Pro',Georgia,serif;font-weight:300;line-height:1.8;overflow-x:hidden}
+
+/* STARS */
+body::before{
+  content:'';position:fixed;inset:0;
+  background:radial-gradient(ellipse at 20% 20%, rgba(212,168,67,0.04) 0%, transparent 60%),
+             radial-gradient(ellipse at 80% 80%, rgba(100,60,180,0.06) 0%, transparent 60%);
+  pointer-events:none;z-index:0
+}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1rem 2rem;display:flex;align-items:center;justify-content:space-between;background:rgba(4,8,15,0.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.nav-logo{font-family:'Cinzel',serif;font-size:1.3rem;font-weight:900;color:var(--gold);letter-spacing:0.1em;text-decoration:none}
+.nav-links{display:flex;gap:1.5rem;list-style:none;flex-wrap:wrap}
+.nav-links a{color:var(--muted);font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;text-decoration:none;transition:color 0.2s}
+.nav-links a:hover{color:var(--gold)}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:8rem 2rem 5rem;position:relative}
+.hero-orb{position:absolute;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(212,168,67,0.07) 0%,transparent 70%);top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none}
+.hero-ring{position:absolute;width:480px;height:480px;border:1px solid var(--border);border-radius:50%;top:50%;left:50%;transform:translate(-50%,-50%) rotate(0deg);animation:spin 40s linear infinite;pointer-events:none}
+.hero-ring::before{content:'◆';position:absolute;top:-8px;left:50%;transform:translateX(-50%);color:var(--gold);font-size:0.8rem}
+@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+.hero-inner{position:relative;z-index:1}
+.hero-eyebrow{display:inline-block;color:var(--gold);font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.4em;text-transform:uppercase;margin-bottom:2rem;opacity:0.9}
+.hero h1{font-family:'Cinzel',serif;font-size:clamp(2.2rem,6vw,4.5rem);font-weight:900;line-height:1.1;color:#fff;margin-bottom:1rem}
+.hero h1 span{color:var(--gold);display:block}
+.hero-sub{font-size:1.15rem;color:var(--muted);max-width:600px;margin:0 auto 2.5rem;line-height:1.7}
+.hero-stats{display:flex;gap:3rem;justify-content:center;margin-bottom:3rem;flex-wrap:wrap}
+.stat{text-align:center}
+.stat-num{font-family:'Cinzel',serif;font-size:2rem;font-weight:900;color:var(--gold);display:block}
+.stat-label{font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);text-transform:uppercase}
+.btn-group{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.btn-primary{background:var(--gold);color:#04080f;font-family:'Cinzel',serif;font-size:0.75rem;letter-spacing:0.15em;text-transform:uppercase;padding:0.9rem 2.5rem;text-decoration:none;font-weight:600;transition:background 0.2s,transform 0.2s}
+.btn-primary:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn-outline{border:1px solid var(--border);color:var(--gold);font-family:'Cinzel',serif;font-size:0.75rem;letter-spacing:0.15em;text-transform:uppercase;padding:0.9rem 2.5rem;text-decoration:none;transition:border-color 0.2s,background 0.2s}
+.btn-outline:hover{border-color:var(--gold);background:var(--glow)}
+
+/* SECTION BASE */
+.section{padding:6rem 2rem;position:relative;z-index:1}
+.container{max-width:1200px;margin:0 auto}
+.section-label{font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.4em;color:var(--gold);text-transform:uppercase;margin-bottom:1rem;display:block}
+.section-title{font-family:'Cinzel',serif;font-size:clamp(1.6rem,4vw,2.8rem);font-weight:600;color:#fff;margin-bottom:1.5rem;line-height:1.2}
+.section-desc{color:var(--muted);max-width:640px;font-size:1.05rem}
+
+/* BODE ORACLE FEATURE */
+.oracle-section{background:linear-gradient(135deg,var(--surface) 0%,#0d1830 100%);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.oracle-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.oracle-badge{display:inline-block;background:rgba(212,168,67,0.1);border:1px solid var(--border);color:var(--gold);font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.3em;padding:0.4rem 1rem;text-transform:uppercase;margin-bottom:1.5rem}
+.oracle-features{list-style:none;margin-top:2rem}
+.oracle-features li{padding:0.7rem 0;border-bottom:1px solid var(--border);color:var(--text);display:flex;align-items:flex-start;gap:1rem;font-size:0.95rem}
+.oracle-features li::before{content:'◆';color:var(--gold);font-size:0.5rem;margin-top:0.55rem;flex-shrink:0}
+.oracle-visual{background:var(--card);border:1px solid var(--border);padding:2.5rem;text-align:center;position:relative}
+.oracle-visual::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at center,rgba(212,168,67,0.05) 0%,transparent 70%)}
+.odu-symbol{font-size:5rem;color:var(--gold);opacity:0.6;display:block;margin-bottom:1rem;font-family:'Cinzel',serif}
+.oracle-visual h3{font-family:'Cinzel',serif;font-size:1.4rem;color:#fff;margin-bottom:0.5rem}
+.oracle-visual p{color:var(--muted);font-size:0.9rem}
+
+/* PAGES GRID */
+.pages-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;margin-top:3rem}
+.page-card{background:var(--card);border:1px solid var(--border);padding:2rem;position:relative;overflow:hidden;transition:border-color 0.3s,transform 0.3s;text-decoration:none;display:block}
+.page-card:hover{border-color:var(--gold);transform:translateY(-4px)}
+.page-card::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at top right,rgba(212,168,67,0.05) 0%,transparent 60%);opacity:0;transition:opacity 0.3s}
+.page-card:hover::before{opacity:1}
+.card-num{font-family:'Cinzel',serif;font-size:0.65rem;color:var(--gold);letter-spacing:0.3em;margin-bottom:1rem;display:block}
+.card-title{font-family:'Cinzel',serif;font-size:1.05rem;color:#fff;margin-bottom:0.75rem;line-height:1.3}
+.card-desc{font-size:0.88rem;color:var(--muted);line-height:1.6}
+.card-arrow{display:inline-block;color:var(--gold);margin-top:1rem;font-size:0.85rem;letter-spacing:0.1em}
+
+/* TOOLS STRIP */
+.tools-strip{background:var(--surface);border-top:1px solid var(--border)}
+.tools-row{display:flex;flex-wrap:wrap;gap:0;border-left:1px solid var(--border)}
+.tool-item{flex:1;min-width:140px;padding:1.75rem 1.5rem;border-right:1px solid var(--border);border-bottom:1px solid var(--border);text-align:center;text-decoration:none;transition:background 0.2s}
+.tool-item:hover{background:var(--glow)}
+.tool-icon{font-size:1.5rem;display:block;margin-bottom:0.5rem}
+.tool-name{font-family:'Cinzel',serif;font-size:0.65rem;color:var(--gold);letter-spacing:0.2em;text-transform:uppercase;display:block;margin-bottom:0.25rem}
+.tool-desc{font-size:0.75rem;color:var(--muted)}
+
+/* ARTICLE TEASER */
+.article-teaser{background:var(--card);border:1px solid var(--border);padding:2rem;text-decoration:none;display:block;transition:border-color 0.3s}
+.article-teaser:hover{border-color:var(--gold)}
+.teaser-tag{font-family:'Cinzel',serif;font-size:0.6rem;letter-spacing:0.3em;color:var(--gold);text-transform:uppercase;margin-bottom:0.75rem;display:block}
+.teaser-title{font-family:'Cinzel',serif;font-size:1.1rem;color:#fff;line-height:1.3;margin-bottom:0.75rem}
+.teaser-desc{font-size:0.88rem;color:var(--muted);line-height:1.6}
+
+/* DIVIDER */
+.divider{text-align:center;color:var(--gold);padding:2rem 0;letter-spacing:0.5em;font-size:0.8rem;opacity:0.5}
+
+/* FOOTER */
+footer{background:#020509;border-top:1px solid var(--border);padding:4rem 2rem 2rem;position:relative;z-index:1}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:3rem}
+.footer-brand p{color:var(--muted);font-size:0.9rem;margin-top:1rem;line-height:1.7;max-width:280px}
+.footer-logo{font-family:'Cinzel',serif;font-size:1.6rem;font-weight:900;color:var(--gold)}
+.footer-col h4{font-family:'Cinzel',serif;font-size:0.65rem;letter-spacing:0.3em;color:var(--gold);text-transform:uppercase;margin-bottom:1.25rem}
+.footer-col ul{list-style:none}
+.footer-col li{margin-bottom:0.6rem}
+.footer-col a{color:var(--muted);font-size:0.88rem;text-decoration:none;transition:color 0.2s}
+.footer-col a:hover{color:var(--gold)}
+.footer-bottom{border-top:1px solid var(--border);padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+.footer-copy{font-size:0.8rem;color:var(--muted)}
+.footer-copy strong{color:var(--gold)}
+
+@media(max-width:900px){
+  .oracle-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .nav-links{display:none}
+}
+@media(max-width:600px){
+  .hero-stats{gap:1.5rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="index.html">EPILDA</a>
+  <ul class="nav-links">
+    <li><a href="https://epilda.com/odu/" target="_blank">Odu Ifa</a></li>
+    <li><a href="https://epilda.com/oracle/" target="_blank">Oracle</a></li>
+    <li><a href="https://epilda.com/circles/" target="_blank">Circles</a></li>
+    <li><a href="https://epilda.com/blog/" target="_blank">Blog</a></li>
+    <li><a href="https://epilda.com/astrology/" target="_blank">Astrology</a></li>
+    <li><a href="https://epilda.com" target="_blank" style="color:var(--gold)">Visit Epilda →</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <div class="hero-orb"></div>
+  <div class="hero-ring"></div>
+  <div class="hero-inner">
+    <span class="hero-eyebrow">The World's First · Ifa Divination Technology Platform</span>
+    <h1>Ancient Wisdom.<br/><span>Digital Precision.</span></h1>
+    <p class="hero-sub">Epilda Spirituality Network merges 4,000 years of Yoruba Ifa tradition with modern technology — bringing the BODE Oracle, 256 Odu corpus, and sacred community tools to 142,000 seekers across 180 nations.</p>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">142K</span><span class="stat-label">Seekers</span></div>
+      <div class="stat"><span class="stat-num">180+</span><span class="stat-label">Nations</span></div>
+      <div class="stat"><span class="stat-num">256</span><span class="stat-label">Odu Ifa</span></div>
+      <div class="stat"><span class="stat-num">4,000+</span><span class="stat-label">Years Wisdom</span></div>
+    </div>
+    <div class="btn-group">
+      <a class="btn-primary" href="https://epilda.com/register.php" target="_blank">Begin Your Journey</a>
+      <a class="btn-outline" href="https://epilda.com/oracle/" target="_blank">Consult the Oracle</a>
+    </div>
+  </div>
+</section>
+
+<!-- BODE ORACLE -->
+<section class="section oracle-section">
+  <div class="container">
+    <div class="oracle-grid">
+      <div>
+        <span class="oracle-badge">First of Its Kind</span>
+        <span class="section-label">BODE Oracle Technology</span>
+        <h2 class="section-title">The World's First AI-Powered Ifa Divination App</h2>
+        <p class="section-desc">BODE Oracle is not a chatbot. It is a structured divination system built on the authentic 256-Odu Ifa corpus — combining traditional Yoruba spiritual science with precision technology to deliver guidance rooted in real lineage knowledge.</p>
+        <ul class="oracle-features">
+          <li>Birth Odu discovery — find your personal Ifa signature by date of birth</li>
+          <li>Complete 256-Odu interpretations with sacrifices, taboos, and ritual guidance</li>
+          <li>Verified Babalawo and Iyanifa consultations via live oracle sessions</li>
+          <li>AI-assisted dream reflection studio with cross-tradition references</li>
+          <li>Astrology integration combining Yoruba and global celestial systems</li>
+          <li>Star destiny readings mapped to traditional Ifa cosmology</li>
+        </ul>
+      </div>
+      <div class="oracle-visual">
+        <span class="odu-symbol">𐎆</span>
+        <h3>BODE Oracle</h3>
+        <p>Ancient divination. Technological precision.<br/>The sacred meets the digital.</p>
+        <br/>
+        <a class="btn-primary" href="https://epilda.com/oracle/" target="_blank" style="font-size:0.65rem">Access the Oracle →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section class="section tools-strip" style="padding:0">
+  <div class="container" style="max-width:100%;padding:0">
+    <div class="tools-row">
+      <a class="tool-item" href="https://epilda.com/feed/" target="_blank">
+        <span class="tool-icon">◈</span>
+        <span class="tool-name">Timeline</span>
+        <span class="tool-desc">Sacred community feed</span>
+      </a>
+      <a class="tool-item" href="https://epilda.com/odu/" target="_blank">
+        <span class="tool-icon">◉</span>
+        <span class="tool-name">Odu Ifa</span>
+        <span class="tool-desc">256 corpus library</span>
+      </a>
+      <a class="tool-item" href="https://epilda.com/oracle/" target="_blank">
+        <span class="tool-icon">◎</span>
+        <span class="tool-name">Oracle</span>
+        <span class="tool-desc">Live divination</span>
+      </a>
+      <a class="tool-item" href="https://epilda.com/circles/" target="_blank">
+        <span class="tool-icon">◌</span>
+        <span class="tool-name">Circles</span>
+        <span class="tool-desc">Private communities</span>
+      </a>
+      <a class="tool-item" href="https://epilda.com/astrology/" target="_blank">
+        <span class="tool-icon">✦</span>
+        <span class="tool-name">Astrology</span>
+        <span class="tool-desc">Celestial guidance</span>
+      </a>
+      <a class="tool-item" href="https://epilda.com/pages/" target="_blank">
+        <span class="tool-icon">◧</span>
+        <span class="tool-name">Community</span>
+        <span class="tool-desc">Practitioner pages</span>
+      </a>
+      <a class="tool-item" href="https://epilda.com/memorial/" target="_blank">
+        <span class="tool-icon">♦</span>
+        <span class="tool-name">Memorial</span>
+        <span class="tool-desc">Ancestral honors</span>
+      </a>
+      <a class="tool-item" href="https://epilda.com/blog/" target="_blank">
+        <span class="tool-icon">◈</span>
+        <span class="tool-name">Blog</span>
+        <span class="tool-desc">Sacred knowledge</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 9 ARTICLE PAGES -->
+<section class="section">
+  <div class="container">
+    <span class="section-label">Sacred Knowledge Library</span>
+    <h2 class="section-title">Explore the Full Epilda Knowledge Cluster</h2>
+    <p class="section-desc">Nine in-depth guides covering every dimension of Yoruba spirituality, Ifa divination technology, and African ancestral wisdom — researched, written, and interlinked for the serious seeker.</p>
+    <div class="pages-grid" style="margin-top:3rem">
+      <a class="page-card" href="epilda-spirituality-network-yoruba-orisa-wisdom.html">
+        <span class="card-num">Article 01</span>
+        <div class="card-title">Epilda Spirituality Network: A Gateway to Yoruba Orisa Wisdom</div>
+        <p class="card-desc">The definitive introduction to what Epilda is, why it exists, and how it bridges 4,000 years of Yoruba wisdom with a global digital community.</p>
+        <span class="card-arrow">Read Article →</span>
+      </a>
+      <a class="page-card" href="ifa-divination-epilda.html">
+        <span class="card-num">Article 02</span>
+        <div class="card-title">Understanding Ifa Divination Through Epilda Spirituality Network</div>
+        <p class="card-desc">How the Ifa divination system works, what the 256 Odu mean, and how Epilda's BODE Oracle brings this ancient technology into the digital age.</p>
+        <span class="card-arrow">Read Article →</span>
+      </a>
+      <a class="page-card" href="ancient-yoruba-spirituality-epilda.html">
+        <span class="card-num">Article 03</span>
+        <div class="card-title">Ancient Yoruba Spirituality Explained by Epilda</div>
+        <p class="card-desc">A deep exploration of Yoruba cosmology, creation myths, the nature of Ashe, and how Epilda preserves and transmits this living tradition.</p>
+        <span class="card-arrow">Read Article →</span>
+      </a>
+      <a class="page-card" href="odu-ifa-knowledge-hub-epilda.html">
+        <span class="card-num">Article 04</span>
+        <div class="card-title">Odu Ifa Knowledge Hub – Epilda Network Guide</div>
+        <p class="card-desc">A complete guide to the 16 principal Odu, the 240 composite signs, their sacred meanings, taboos, sacrifices, and how to study them via Epilda.</p>
+        <span class="card-arrow">Read Article →</span>
+      </a>
+      <a class="page-card" href="orisa-african-spirituality-epilda.html">
+        <span class="card-num">Article 05</span>
+        <div class="card-title">The Role of Orisa in African Spirituality – Epilda Network</div>
+        <p class="card-desc">Who are the Orisa? How Sango, Oshun, Ogun, Yemoja, and Obatala govern cosmic forces — and how to build authentic devotional relationships.</p>
+        <span class="card-arrow">Read Article →</span>
+      </a>
+      <a class="page-card" href="yoruba-religion-revival-epilda.html">
+        <span class="card-num">Article 06</span>
+        <div class="card-title">Epilda and the Revival of Indigenous Yoruba Religion</div>
+        <p class="card-desc">How Yoruba religion survived the diaspora, re-emerged globally, and how Epilda is now at the center of its authentic 21st-century revival.</p>
+        <span class="card-arrow">Read Article →</span>
+      </a>
+      <a class="page-card" href="ifa-divination-traditions-epilda.html">
+        <span class="card-num">Article 07</span>
+        <div class="card-title">How Epilda Preserves Ifa Divination Traditions</div>
+        <p class="card-desc">The technology of tradition-keeping: how Epilda's platform architecture was built specifically to protect the integrity of Ifa knowledge in the digital era.</p>
+        <span class="card-arrow">Read Article →</span>
+      </a>
+      <a class="page-card" href="ori-consciousness-epilda.html">
+        <span class="card-num">Article 08</span>
+        <div class="card-title">Exploring Ori Consciousness with Epilda Spirituality Network</div>
+        <p class="card-desc">The Yoruba concept of Ori as personal divinity, chosen destiny, and inner GPS — and why cultivating Ori is the foundation of all spiritual practice.</p>
+        <span class="card-arrow">Read Article →</span>
+      </a>
+      <a class="page-card" href="african-ancestral-spirituality-epilda.html">
+        <span class="card-num">Article 09</span>
+        <div class="card-title">African Ancestral Spirituality &amp; Epilda Network</div>
+        <p class="card-desc">How African ancestral veneration works, why the dead remain active participants in the lives of the living, and how Epilda supports this sacred relationship.</p>
+        <span class="card-arrow">Read Article →</span>
+      </a>
+      <a class="page-card" href="orunmila-teachings-epilda.html">
+        <span class="card-num">Article 10</span>
+        <div class="card-title">Complete Guide to Orunmila Teachings – Epilda Network</div>
+        <p class="card-desc">Orunmila: witness to destiny, keeper of Ifa. A complete guide to his teachings on wisdom, character, destiny, and the path of iwa pele.</p>
+        <span class="card-arrow">Read Article →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="divider">◆ &nbsp; ◆ &nbsp; ◆</div>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">EPILDA</div>
+        <p>The world's first Ifa Divination technology platform. Ancient Yoruba wisdom, digital precision. Connecting 142,000 seekers across 180+ nations.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="https://epilda.com/feed/" target="_blank">Timeline</a></li>
+          <li><a href="https://epilda.com/odu/" target="_blank">Odu Ifa</a></li>
+          <li><a href="https://epilda.com/oracle/" target="_blank">Oracle</a></li>
+          <li><a href="https://epilda.com/circles/" target="_blank">Circles</a></li>
+          <li><a href="https://epilda.com/astrology/" target="_blank">Astrology</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Community</h4>
+        <ul>
+          <li><a href="https://epilda.com/pages/" target="_blank">Community Pages</a></li>
+          <li><a href="https://epilda.com/blog/" target="_blank">Sacred Blog</a></li>
+          <li><a href="https://epilda.com/memorial/" target="_blank">Memorial</a></li>
+          <li><a href="https://epilda.com/register.php" target="_blank">Register</a></li>
+          <li><a href="https://epilda.com/login.php" target="_blank">Login</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Knowledge</h4>
+        <ul>
+          <li><a href="epilda-spirituality-network-yoruba-orisa-wisdom.html">Yoruba Orisa</a></li>
+          <li><a href="ifa-divination-epilda.html">Ifa Divination</a></li>
+          <li><a href="odu-ifa-knowledge-hub-epilda.html">Odu Ifa Guide</a></li>
+          <li><a href="ori-consciousness-epilda.html">Ori Consciousness</a></li>
+          <li><a href="orunmila-teachings-epilda.html">Orunmila</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2026 <strong>Epilda Spirituality Network</strong> · Ancient wisdom. Digital precision. · <a href="https://epilda.com" target="_blank" style="color:var(--gold)">epilda.com</a></span>
+      <span class="footer-copy">Built for seekers across 180+ nations.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
